@@ -1,8 +1,10 @@
 ---
 title: Compromised 🔐
-tags: security taint js python microsoft windows
+tags: security taint js python microsoft windows privacy
 ---
 > who's next?
+
+- [ Ex-DGSI : il explique pourquoi votre email est certainement déjà leaké, hacké et les conséquences (2026)](https://www.youtube.com/watch?v=w8NCmpeKQHs)
 
 # 2026
 - [	CPU-Z and HWMonitor compromised](https://news.ycombinator.com/item?id=47717847)

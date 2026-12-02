@@ -1,6 +1,5 @@
 ---
 title: '# Codingame'
-published: true
 tags: codingame AI puzzle c++
 toc: true
 excerpt_separator: ""
@@ -35,6 +34,7 @@ see [Stacktrace]({% post_url 2022-12-08-cpp-stacktrace %}) - for a quick Signal 
 </div>
 
 [**compiler**](https://www.codingame.com/playgrounds/40701/help-center/languages-versions): g++ 11.2.0 mode C++20  
+    - unfortunately g++ 11.x doesn't support [format]({% post_url 2022-09-30-cpp-format %})
 **flags**: -std=gnu++17 -Werror=return-type -g -pthread  
 **libraries**: -lm -lpthread -ldl -lcrypt  
 

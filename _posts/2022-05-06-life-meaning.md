@@ -20,3 +20,4 @@ La vie a quoi ca sert? On s'en bas les couilles... il n'y a pas _LE_ sens de la 
 
 **see also**
 - Avant de savoir s'il y a une vie après la mort, il conviendrait de se rassurer qu'il y en une avant, qu'il convient de ne pas la rater. [comment on ](https://www.youtube.com/watch?v=vA2xH91VzkA)
+  - [ J AI RE-RE-RE-RE-REINSTALLÉ JEAN CLAUDE (mon assistant IA) ](https://www.youtube.com/watch?v=6PY8RC9p92Y)

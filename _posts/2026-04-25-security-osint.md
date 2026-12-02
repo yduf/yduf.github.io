@@ -17,6 +17,10 @@ Visualize dependencies between data to detect pivot.
 - [overpass turbo](https://overpass-turbo.eu/) -  un outil web de filtrage de données pour OpenStreetMap.
 - [	Dating a takeoff photo to the second using runway markings as a ruler](https://blog.spuria.app/writeups/angle-of-ascent-billund-klm-takeoff/) / [HN](https://news.ycombinator.com/item?id=49841471)
 
+## GeoInt
+
+- [ Cette photo a suffi pour me localiser ](https://www.youtube.com/watch?v=u7so6qZXSyE)
+
 # Tools
 - sherlock - recherche d'utilisateur sur internet
 - whatsmyname

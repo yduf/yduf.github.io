@@ -1,5 +1,4 @@
 ---
-published: true
 title: C++ format
 tags: c++ string format single-header
 ---

@@ -52,3 +52,8 @@ TBD
 
 - [ Proton Reveals What AI REALLY Knows About You ](https://www.youtube.com/watch?v=gALlnlFt4LU)
   
+# Site
+
+## Stackoverflow
+
+- [Shared link tracking](https://chatgpt.com/share/6afae7f6-855c-83eb-bef9-8a5536313f48) - userid of people sharing a link of a post, is embedded in the post. (you learn it when you are credited with a badge)

@@ -1,9 +1,19 @@
 ---
 title: String Interpolation
-tags: string crystal ruby lua scala dlang 
+tags: string crystal ruby lua scala dlang security
 toc: true
 ---
 > or variable binding
+
+<div class="encart red" markdown="1">
+String concatenation / interpolation is a known security issue in multiple context:
+- SQL injection -> **use bind variable instead**
+- spark injection ( spark doesn't provide variable binding as security measure)
+- Cross-Site Scripting (XSS) (javascript/hmtl injection)
+- LLM/Agent Prompt injection
+
+Best solution is in general to have a clear distinction between user input and template content.
+</div>
 
 # [C++20 ⮺](https://stackoverflow.com/questions/63121776/simplest-syntax-for-string-interpolation-in-c)
 via std::format

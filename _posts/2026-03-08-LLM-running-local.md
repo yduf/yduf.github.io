@@ -3,14 +3,20 @@ title: Running Local LLM 🤖
 tags: LLM local-mode at_home offline
 toc: true
 ---
-> Running Model locally - [Cursor@Home]({% post_url 2025-12-17-llm-cursor-at-home %})
+> Running Model locally - [Cursor@Home]({% post_url 2025-12-17-llm-cursor-at-home %})F
 
+- [ Local AI is No Longer an Option. Here is Why ](https://www.youtube.com/watch?v=vVxujZS4hFA){: .reference-only}
+  - [openrouter dashboard](https://openrouter.ai/rankings) 
+  - [Qwen 3.8 - 27B - 144$ insurance](https://www.youtube.com/watch?v=vVxujZS4hFA&t=1289s){: .reference-only} 
+  - [Deepseek-4.1 Flash](https://www.youtube.com/watch?v=vVxujZS4hFA&t=1581s&pp=0gcJCWMAwfN6Pr3D) - have a copy
+    - [ Run 400B+ LLM Models on Your 4GB Laptop **AirLLM** ](https://www.youtube.com/watch?v=BhhEhfJ4ao0){: .reference-only} - 1.83s t/s (colibri)
 
 **see also**
 - [ 4-node AMD cluster](https://www.youtube.com/watch?v=32cjdHVoSRo) - runing 512GB Model locally / needs $$$$
   - 4-node Minisforum MS-S1 Max Strix Halo cluster
 - [tokenspeed](https://mikeveerman.github.io/tokenspeed/?rate=30.1&mode=code) / [HN](https://news.ycombinator.com/item?id=48174920)
-  
+- [ The Local Models I Run 24/7 Now (3 Months Later) ](https://www.youtube.com/watch?v=Jw99x0S7s_4){: .reference-only} - running a set of local model with 16Gb
+
 # [ Models  ⮺](https://huggingface.co/models)
 
 <div class="encart blue" markdown="1">
@@ -161,7 +167,13 @@ Typical strengths:
  Every day I envy the version of me that bought the 5090 instead of the 5070 before I really learned how important the onboard ram was. 
 </div>
 
-- [ I Run Full DeepSeek v4.1 Flash on a 12GB GPU ](https://www.youtube.com/watch?v=nkb4mfa3S0A)
+- [ Deepseek V4.1 Flash Runs With No GPU Just 64GB RAM ](https://www.youtube.com/watch?v=wiMs92u-dk0)
+  - see also [Nemotron](#)
+- [ I Run Full DeepSeek v4.1 Flash on a 12GB GPU ](https://www.youtube.com/watch?v=nkb4mfa3S0A){: .reference-only}
+
+# Nemotron 30B
+
+To be tested, smaller model
 
 # Quantisation
 
@@ -222,6 +234,12 @@ This refers to a model that is specifically trained or fine-tuned to follow inst
 DFlash is a novel speculative decoding method that utilizes a lightweight block diffusion model for drafting. It enables efficient, high-quality parallel drafting that pushes the limits of inference speed.
 
 ## Uncensored
+
+- [ I Tested Every Uncensored Local AI Model (8GB to 32GB VRAM) ](https://www.youtube.com/watch?v=j-VqPVjztJE){: .reference-only} - best uncensored models listed by memory footprint
+  - refusal count is not a good metrics.
+  - ollama context length is important for thinking model (otherwise they will stop in the middle when their context is exhausted)
+  - download stats - is a pour indicator of the performance of the models
+  - persona is also accountable for censorship
 - [ Uncensored AI Costs $5 to Make. Nobody Can Stop It. ](https://www.youtube.com/watch?v=EArYx3GZSlQ)
   - [Heretic: Fully automatic censorship removal for language models](https://github.com/p-e-w/heretic#heretic-fully-automatic-censorship-removal-for-language-models---) - a tool that removes censorship (aka "safety alignment") from transformer-based language models without expensive post-training. It combines an advanced implementation of directional ablation, also known as "abliteration" (Arditi et al. 2024, Lai 2025 (1, 2)), with a TPE-based parameter optimizer powered by Optuna.
 

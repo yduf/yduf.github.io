@@ -31,6 +31,12 @@ Choose markdown
 
 Then typing // then Tab in CHANGELOG.md inserts: current date.
 
+<div class="encart blue" markdown="1">
+Notes: you can have this setup global or [per project](https://chatgpt.com/share/6b00103a-98fc-83eb-9974-1c52538d4223)
+
+Which can be helpful when sharing them accross host
+</div>
+
 ## With Extension
 
 cf [my own](https://github.com/yduf/Calendar?tab=readme-ov-file#calendar)

@@ -1,5 +1,4 @@
 ---
-published: true
 title: Unprojecting text with ellipses
 tags: ocr image text ellipse homography
 ---

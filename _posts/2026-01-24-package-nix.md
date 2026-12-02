@@ -93,8 +93,20 @@ Move /nix via a mount, never via a symlink
 Nix require to be located at `/nix`. Things to consider is that as package are downloaded the `/nix` folder will consume more space.
 So it may be wise to locate it on its own partition (not on `/`)
 
-The [recommended way](https://chatgpt.com/share/69935fac-4e0c-800d-aa68-27de3abe706a) to do that is to dedicate a partion a use a bind mount
+The [recommended way](https://chatgpt.com/share/69935fac-4e0c-800d-aa68-27de3abe706a) to do that is to dedicate a partion and use a bind mount
 
+<div class="encart red" markdown="1">
+**But when doing so + using root nix-dameon** you break the system (dameon won't start automatically):
+The nix systemd unit files are symlinks that point into the /nix partition — and systemd needs to load them before /nix is mounted. This is a deterministic boot race that fails every time.
+
+Simple fix is to replace the symlink by a copy of the file for:
+/etc/systemd/system/nix-daemon.service  → /nix/var/nix/profiles/default/lib/systemd/system/nix-daemon.service
+                                            → /nix/store/j6k7…-nix-2.33.1/lib/systemd/system/nix-daemon.service
+/etc/systemd/system/nix-daemon.socket
+
+But you have to update them each time nix is upgraded.  
+see bin/fix-nix-daemon.sh for a custom script doing so.
+</div>
 
 # [Package Install ⮺](https://chatgpt.com/share/6974d688-4890-800d-b862-c5c8c0c596d7)
 

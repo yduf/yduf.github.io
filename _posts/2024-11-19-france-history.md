@@ -44,8 +44,12 @@ L'Histoire des Gaulois a été écrite par Jules Cesar.
 - [> 4.2 Millions de mort pendant la Guerre des Gaules](https://www.youtube.com/shorts/Kw4qqwl4dZg) 
   -  [L’empire n’a jamais pris fin](https://www.youtube.com/playlist?list=PLv1KZC6gJTFlbdBD_610rc3yAd5x3qu56) / [rencontre apocalyptique avec Pacôme Thiellement(https://www.lesinrocks.com/livres/lempire-na-jamais-pris-fin-rencontre-apocalyptique-avec-pacome-thiellement-704855-28-10-2026/) - _Ce n’est pas la France qu’on déteste, ce sont les connards._
 
-### see also
+# see also
 - [Imperial boomerang](https://en.wikipedia.org/wiki/Imperial_boomerang) - the thesis that governments that develop repressive techniques to control colonial territories will eventually deploy those same techniques domestically against their own citizens. 
 - [The British Empire Was Much Worse Than You Realize](https://www.newyorker.com/magazine/2022/04/04/the-british-empire-was-much-worse-than-you-realize-caroline-elkinss-legacy-of-violence) / [HN](https://news.ycombinator.com/item?id=42558142) - The world’s biggest colonial power prided itself on being a liberal democracy. Was this part of the problem?
 - [Le racisme à l'époque, c'était pas un jeu](https://www.youtube.com/watch?v=O9K1uN3qBKI) - un pilote de ligne noir, raconte la frayeur de Mohamed Alis quand il decouvre que c'est lui qui va piloter l'avion. Un echange sur la manipulation et les biais induis (Tarzan & les sauvages).
 - [ Muhammad Ali met poliment en garde son présentateur](https://www.youtube.com/watch?v=PMmvX32HpfQ)
+
+## Police
+
+- [ Ta police nationale est née d'une loi signée Pétain. Pourquoi personne n'en parle ? ](https://www.youtube.com/watch?v=26LFWWnvgSs)

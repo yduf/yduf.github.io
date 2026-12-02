@@ -1,11 +1,11 @@
 ---
-published: true
-title: StackTrace ≅ (C++)
+title: StackTrace(C++) ≅ 
 tags: debug-c++ stacktrace single-header
+toc: true
 ---
 > How to automatically generate a stacktrace when my program crashes - [SO](https://stackoverflow.com/questions/77005/how-to-automatically-generate-a-stacktrace-when-my-program-crashes)
 
-### [Backward-cpp](https://github.com/bombela/backward-cpp?tab=readme-ov-file#backward-cpp-)
+# [Backward-cpp](https://github.com/bombela/backward-cpp?tab=readme-ov-file#backward-cpp-)
 Header only - a beautiful stack trace pretty printer for C++.
 - can be installed via meson or conan or directly
 
@@ -46,19 +46,19 @@ This would be the .run config
 And you will get this automatically
 [![caption](https://github.com/bombela/backward-cpp/raw/master/doc/pretty.png)](https://github.com/bombela/backward-cpp/tree/master?tab=readme-ov-file#backward-cpp-)
 
-### [Cpptrace](https://github.com/jeremy-rifkin/cpptrace?tab=readme-ov-file#cpptrace-)
+# [Cpptrace](https://github.com/jeremy-rifkin/cpptrace?tab=readme-ov-file#cpptrace-)
 A simple, portable, and self-contained C++ stacktrace library supporting C++11 and greater on Linux
 - can be installed via conan
 
 [![caption](https://github.com/jeremy-rifkin/cpptrace/raw/main/res/from_current.png)](https://github.com/jeremy-rifkin/cpptrace?tab=readme-ov-file#30-second-overview)
 
-### see also
+# see also
 
 - [std::basic_stacktrace (c++23)](https://en.cppreference.com/w/cpp/utility/basic_stacktrace)
 - [de-boostified version of libstacktrace.](https://github.com/eyalroz/stacktrace/)
 - [symbolizer (folly)](https://github.com/facebook/folly/tree/main/folly/experimental/symbolizer) - older than boost
 
-### [Shortest implementation with glib](https://stackoverflow.com/questions/77005/how-to-automatically-generate-a-stacktrace-when-my-program-crashes)
+## [Shortest implementation with glib](https://stackoverflow.com/questions/77005/how-to-automatically-generate-a-stacktrace-when-my-program-crashes)
 
 {% highlight cpp %}
 #include <stdio.h>

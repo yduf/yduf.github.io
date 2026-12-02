@@ -17,6 +17,11 @@ toc: true
 ## Drums Cover
 
 - [ Gorillaz - On Melancholy Hill (Drum Cover) ](https://www.youtube.com/watch?v=if-xeKkqvTY)
+- [  How to Play 🥁 Feel Good Inc Gorillaz ](https://www.youtube.com/watch?v=A8dlT9vO7eI)
+
+- [  Back In Black : le groove le plus SIMPLE du rock… que tout le monde joue mal ](https://www.youtube.com/watch?v=usxuCqkEQaM)
+
+- [ Run to the Hills - Iron Maiden | Pocket Gameplay Preview ](https://www.youtube.com/watch?v=CzYIPiYw_CE)
 
 **see also**
 - [Musica Crolles](https://www.musicacrolles.com/)

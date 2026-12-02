@@ -1,6 +1,6 @@
 ---
 title: "# Code Server"
-tags: vscode security remote editor ssh telemetry
+tags: vscode security remote editor ssh telemetry home-lab
 toc: true
 ---
 > Run VS Code on any machine anywhere and access it in the browser. - [ChatGPT](https://chatgpt.com/share/6ae5c75d-115c-83ed-9aff-93fdb0a4be56)
@@ -103,6 +103,21 @@ $ ssh -N -L 8080:127.0.0.1:8080 yves-lab
 
 # open browser on client at http://localhost:8080
 {% endhighlight %}
+
+## https
+
+<div class="encart green" markdown="1">
+Otherwise some browser (eg firefox) will complain about http for certain operation (like clipboard access)
+
+```bash
+# open browser on client at https://localhost:8080
+```
+
+</div>
+
+see [certificate]({% post_url 2022-01-06-ssh-certificate %})
+
+
 
 **see also**
 - [Expose code-server](https://github.com/coder/code-server/blob/main/docs/guide.md#expose-code-server)

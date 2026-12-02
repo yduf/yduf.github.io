@@ -115,6 +115,11 @@ Did you know that it is named _Claude_ in reference to _Claude Shanon_ the man t
     - KAIROS: the unreleased autonomous agent mode
 - [Backdoor in Claude Code for VS Code extension on the Cursor Marketplace ](https://news.ycombinator.com/item?id=50300683) -The core problem is that VScode extensions does not need to be signed at all 
   - A malicious actor used access to Cursor’s marketplace to publish a tampered copy of the Claude Code extension, which we didn’t build or publish. The versions on our official channels are not affected and this only impacts Cursor users. - [HN](https://news.ycombinator.com/item?id=50304129)
+- [ I Checked What Claude & ChatGPT. Are Really Sending Over the Network ](https://www.youtube.com/watch?v=shAxoFnjtRI) - not only claude or cursor
+  - telemetry is only the tip of the iceberg,
+  - a lot of info (including secret) may be send outside
+    - your email address may be part of it
+    - as well as ssh secret & passwordLet
 
 **see also**
 - [Claude Code Is Steganographically Marking Requests](https://thereallo.dev/blog/claude-code-prompt-steganography) / [HN](https://news.ycombinator.com/item?id=48734373) - claude code todays date differently depending on local configuration to tweek behavior depending on users

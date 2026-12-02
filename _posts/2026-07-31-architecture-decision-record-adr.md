@@ -1,6 +1,6 @@
 ---
 title: "Architecture Decision Record (/doc/adr)"
-tags: architecture
+tags: architecture markdown
 ---
 > An Architecture Decision Record (ADR) is a short document that captures an important architectural decision made for a software system, along with the reasoning behind it and its consequences.
 
