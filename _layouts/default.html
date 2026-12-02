@@ -13,7 +13,7 @@
     {% include _mermaid_support.html %}
     {% endif %}
 
-    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
+    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css?v={{ site.time | date: '%s' }}" />
     <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
   
     <style>
@@ -232,19 +232,30 @@
     
 
     <script>
-      // Minimal dark mode persistence with localStorage
+      // Minimal dark mode persistence with localStorage.
+      // Add ?theme=light or ?theme=dark to the URL to force a theme, which is
+      // handy when comparing the local preview with the GitHub Pages site.
       (function() {
         const toggle = document.getElementById('dark-mode-toggle');
-        
-        // Restore saved preference on page load
-        if (localStorage.getItem('darkMode') === 'enabled') {
-          toggle.checked = true;
+        const forced = new URLSearchParams(window.location.search).get('theme');
+
+        try {
+          if (forced === 'light' || forced === 'dark') {
+            toggle.checked = forced === 'dark';
+            localStorage.setItem('darkMode', toggle.checked ? 'enabled' : 'disabled');
+          } else if (localStorage.getItem('darkMode') === 'enabled') {
+            // Restore saved preference on page load
+            toggle.checked = true;
+          }
+
+          // Save preference when toggled
+          toggle.addEventListener('change', function() {
+            localStorage.setItem('darkMode', this.checked ? 'enabled' : 'disabled');
+          });
+        } catch (e) {
+          // localStorage can be unavailable (private mode, storage disabled).
+          // The site still works, it just cannot remember the preference.
         }
-        
-        // Save preference when toggled
-        toggle.addEventListener('change', function() {
-          localStorage.setItem('darkMode', this.checked ? 'enabled' : 'disabled');
-        });
       })();
     </script>
     
